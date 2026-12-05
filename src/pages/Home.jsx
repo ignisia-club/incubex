@@ -107,18 +107,8 @@ export default function Home() {
             <iconify-icon icon="mdi:instagram" width="25" height="25"></iconify-icon>
           </a>
           <a
-            class="hero-social-link hero-social-x"
-            href="https://x.com/ignisiamit?s=11"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="X (Twitter): @ignisiamit"
-            title="X (Twitter): @ignisiamit"
-          >
-            <iconify-icon icon="simple-icons:x" width="21" height="21"></iconify-icon>
-          </a>
-          <a
             class="hero-social-link hero-social-linkedin"
-            href="https://www.linkedin.com/company/ignisia-26/"
+            href="https://www.linkedin.com/company/ignisia-mit/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn: @ignisia"
@@ -1405,8 +1395,7 @@ export default function Home() {
               <span class="block font-semibold text-slate-800 text-xs sm:text-sm">Social Handles:</span>
               <div class="text-xs sm:text-sm text-slate-600 space-y-0.5 mt-0.5">
                 <p>Instagram: <a href="https://www.instagram.com/ignisiamit?igsh=cm5hamdoYXVsODR1&amp;utm_source=qr" target="_blank" rel="noopener noreferrer" class="text-indigo-600 hover:underline font-medium">@ignisiamit</a></p>
-                <p>X (Twitter): <a href="https://x.com/ignisiamit?s=11" target="_blank" rel="noopener noreferrer" class="text-indigo-600 hover:underline font-medium">@ignisiamit</a></p>
-                <p>LinkedIn: <a href="https://www.linkedin.com/company/ignisia-26/" target="_blank" rel="noopener noreferrer" class="text-indigo-600 hover:underline font-medium">@ignisia</a></p>
+                <p>LinkedIn: <a href="https://www.linkedin.com/company/ignisia-mit/" target="_blank" rel="noopener noreferrer" class="text-indigo-600 hover:underline font-medium">@ignisia</a></p>
               </div>
             </div>
           </div>
